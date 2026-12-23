@@ -1,0 +1,4 @@
+2026-12-23 23:29:25 | INFO    | Starting ETL run RUN-20261223-175925 | policy v2.0.0
+2026-12-23 23:29:25 | INFO    | Loaded raw_marks=1207 rows, raw_attendance=243 rows
+2026-12-23 23:29:26 | INFO    | Reconciliation PASS | marks: 1207 -> 1200 | att: 243 -> 240 | anomalies=29
+2026-12-23 23:29:26 | INFO    | Current term (2026-S4): N=120 | PASS=91 (75.8%) | DETAINED=13 (ML recoverable=6) | FAIL=10 | ABSENT=6
