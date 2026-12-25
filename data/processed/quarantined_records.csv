@@ -1,4 +1,0 @@
-student_id,student_name,department,section,semester,term_id,subject_code,subject_name,credits,internal_marks,external_marks,marks_obtained,max_marks,exam_date,faculty_advisor,quarantine_reason,effective_marks,is_absent,dq_flag,resolution_category
-STU999,Ghost Record One,CSE,A,Sem-4,2026-S4,CS401,Database Management Systems,4,20,50,70,100,2026-05-12,Dr. Kavita Rao,ORPHAN_NO_ATTENDANCE_RECORD,,,,
-STU998,Ghost Record Two,IT,B,Sem-4,2026-S4,CS403,Operating Systems,4,15,42,57,100,2026-05-16,Dr. Sunita Deshmukh,ORPHAN_NO_ATTENDANCE_RECORD,,,,
-STU155,Omkar Sharma,ECE,A,Sem-4,2026-S4,CS404,Computer Networks,3,21,46,ERR,100.0,2026-05-18,Dr. Sanjay Kulkarni,corrupt_non_numeric(ERR),0.0,N,corrupt_non_numeric(ERR),INVALID_TOKEN

@@ -1,9 +1,0 @@
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.DS_Store
-Thumbs.db
-logs/_pdf_prof/
-logs/chrome_profile/
-logs/edge_prof/
